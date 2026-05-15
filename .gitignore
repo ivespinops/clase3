@@ -4,3 +4,4 @@ __pycache__/
 *.log
 jobs.db
 .env
+.claude/
